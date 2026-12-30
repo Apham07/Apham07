@@ -1,0 +1,17 @@
+<svg fill="none" viewBox="0 0 800 12" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .line { stroke: #30363d; stroke-width: 2; }
+    .pulse {
+      stroke: #00ff41;
+      stroke-width: 2;
+      stroke-dasharray: 120 800;
+      animation: scan 3s linear infinite;
+    }
+    @keyframes scan {
+      0% { stroke-dashoffset: 920; }
+      100% { stroke-dashoffset: 0; }
+    }
+  </style>
+  <line x1="0" y1="6" x2="800" y2="6" class="line" />
+  <line x1="0" y1="6" x2="800" y2="6" class="pulse" />
+</svg>
